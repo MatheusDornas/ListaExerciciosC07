@@ -15,6 +15,5 @@ int main(){
         *(alfabeto+i) = letra+i;
         printf("%c ", *(alfabeto+i));
     }
-
-
+    free(alfabeto);
 }
